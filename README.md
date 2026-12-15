@@ -13,8 +13,13 @@ The **`real27v3`** squad file uses **Josh's Ultimate AI FC 25 26/27 Squad Update
   - Adds players who are not in the base FC 25 database, including **Estêvão** (Chelsea), **Rio Ngumoha** (Liverpool), **Kendry Páez** (Chelsea), **Dro** (PSG), **Wesley França** (AS Roma), **José Manuel López** (Argentina), **Neymar**, **James Rodríguez**, and Classic XI icons.
 - **2026/27 Club Transfers, Starting XIs, Loans, and PlayStyles:**
   - Updates club rosters across all major leagues with pre-configured 2026/27 club Starting XIs, 935 active loans, and updated FC 27 PlayStyles and ratings.
-- **Updated 2026/27 Managers (523 changes):**
-  - Updates real club managers, including **Xabi Alonso** (Real Madrid), **Massimiliano Allegri** (AC Milan), **Cristian Chivu** (Inter Milan), **Thomas Frank** (Tottenham), **Vincent Kompany** (Bayern Munich), and **Maurizio Sarri** (Lazio).
+- **Updated December 2026 Club and National Team Managers (374 updated managers):**
+  - Updates managers to match real-world December 2026 appointments across all major leagues and national teams:
+    - **Premier League:** Xabi Alonso (Chelsea), Roberto De Zerbi (Tottenham), Andoni Iraola (Liverpool), Enzo Maresca (Manchester City), Mauricio Pochettino (Manchester United), Matthias Jaissle (Newcastle), Thomas Frank (Crystal Palace), Oliver Glasner (Nottingham Forest), Álvaro Arbeloa (Fulham), Marco Rose (Bournemouth)
+    - **La Liga:** José Mourinho (Real Madrid), Hansi Flick (Barcelona), Diego Simeone (Atlético de Madrid), Edin Terzić (Athletic Club), Íñigo Pérez (Villarreal), Luis García (Sevilla), Pellegrino Matarazzo (Real Sociedad)
+    - **Serie A:** Rúben Amorim (AC Milan), Cristian Chivu (Inter Milan), Luciano Spalletti (Juventus), Massimiliano Allegri (Napoli), Maurizio Sarri (Atalanta), Gennaro Gattuso (Lazio), Gian Piero Gasperini (AS Roma), Raffaele Palladino (Bologna), Paolo Vanoli (Fiorentina), Daniele De Rossi (Genoa), Cesc Fàbregas (Como)
+    - **Bundesliga & Ligue 1:** Vincent Kompany (Bayern Munich), Niko Kovač (Dortmund), Kasper Hjulmand (Leverkusen), Ole Werner (RB Leipzig), Albert Riera (Frankfurt), Luis Enrique (PSG), Filipe Luís (Monaco), Bruno Génésio (Marseille), Davide Ancelotti (Lille)
+    - **National Teams & Other Clubs:** Zinedine Zidane (France), Jürgen Klopp (Germany), Jorge Jesus (Portugal), Roberto Mancini (Italy), Thomas Tuchel (England), Lionel Scaloni (Argentina), Marco Silva (Benfica), Míchel (Ajax), Ange Postecoglou (Al Nassr)
 - **Real Serie A Club Names and Colors:**
   - Renames the four unlicensed Serie A clubs to **AC Milan**, **Inter Milan**, **Atalanta**, and **Lazio** with corrected club colors.
 - **2026/27 League Promotions and Relegations (67 club moves across 5 European league pyramids):**
