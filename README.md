@@ -1,7 +1,7 @@
-# EA SPORTS FC 25 — 2026/27 Squad Update (`Real27v2`)
+# EA SPORTS FC 25 — 2026/27 Squad Update (`real27v3`)
 
 This repository contains an updated squad file for **EA SPORTS FC 25 (PC)**.
-The squad file updates club rosters, international national teams, player ratings, official shirt numbers, and league promotions and relegations for the **2026/27 season**.
+The **`real27v3`** squad file uses **Josh's Ultimate AI FC 25 26/27 Squad Update V2** as its base and includes **ViP3eR's AIO FacePack V9** face, hair, and tattoo unlocks patched in-place.
 
 > **CAUTION:** Use this squad file for **offline modes only** (Kick-Off, Tournament, and Career Mode). Do not use this file in online modes such as Ultimate Team or Online Seasons.
 
@@ -9,38 +9,27 @@ The squad file updates club rosters, international national teams, player rating
 
 ## Included Updates
 
-- **2026 International National Teams (44 teams updated, 285 new call-ups):**
-  - Updates all **29 Men's National Teams** (26 players each) and all **15 Women's National Teams** (23 players each) with 2026 real-world squads, starting XIs, formations, captains, set-piece takers, shirt numbers, and team ratings.
-  - **Key Men's Squad Highlights:**
-    - **Argentina (83 OVR):** Nico Paz, Giuliano Simeone, Marcos Senesi, Juan Musso, Facundo Medina, Valentín Barco, Thiago Almada
-    - **England (84 OVR):** Elliot Anderson, Nico O'Reilly, Ollie Watkins, Ivan Toney, John Stones, Kobbie Mainoo, Noni Madueke, Djed Spence, Jarell Quansah
-    - **France (86 OVR):** Rayan Cherki, Marcus Thuram, Maxence Lacroix, Robin Risser, Jean-Philippe Mateta, Lucas Hernández, Maghnes Akliouche, Malo Gusto
-    - **Spain (86 OVR):** Joan García, Marcos Llorente, Eric García, Gavi, Marc Pubill, Borja Iglesias, Víctor Muñoz, Yeremy Pino
-    - **Germany (84 OVR):** Waldemar Anton, Aleksandar Pavlović, Marc-André ter Stegen, Nathaniel Brown, Kai Havertz, Malick Thiaw, Maximilian Beier, Nick Woltemade, Lennart Karl, Assan Ouédraogo
-    - **Portugal (84 OVR):** João Cancelo, Matheus Nunes, Gonçalo Guedes, Samú Costa, Tomás Araújo
-    - **Netherlands (82 OVR):** Robin Roefs, Marten de Roon, Quinten Timber, Mats Wieffer, Crysencio Summerville, Guus Til, Jorrel Hato, Wout Weghorst
-    - **Italy (83 OVR):** Marco Carnesecchi, Federico Dimarco, Manuel Locatelli, Bryan Cristante, Mateo Retegui, Leonardo Spinazzola, Elia Caprile, Giorgio Scalvini, Marco Palestra, Gianluca Scamacca, Francesco Pio Esposito, Niccolò Pisilli
-  - Also updates Croatia, Norway, United States, Morocco, Denmark, Poland, Scotland, Sweden, Ukraine, Wales, Ghana, Czechia, Ireland, Northern Ireland, Iceland, Romania, Hungary, Finland, Mexico, New Zealand, Qatar, and all 15 Women's National Teams (Spain, England, France, United States, Germany, Netherlands, and more).
+- **New 2026/27 Players and Wonderkids (+4,552 added players):**
+  - Adds players who are not in the base FC 25 database, including **Estêvão** (Chelsea), **Rio Ngumoha** (Liverpool), **Kendry Páez** (Chelsea), **Dro** (PSG), **Wesley França** (AS Roma), **José Manuel López** (Argentina), **Neymar**, **James Rodríguez**, and Classic XI icons.
+- **2026/27 Club Transfers, Starting XIs, Loans, and PlayStyles:**
+  - Updates club rosters across all major leagues with pre-configured 2026/27 club Starting XIs, 935 active loans, and updated FC 27 PlayStyles and ratings.
+- **Updated 2026/27 Managers (523 changes):**
+  - Updates real club managers, including **Xabi Alonso** (Real Madrid), **Massimiliano Allegri** (AC Milan), **Cristian Chivu** (Inter Milan), **Thomas Frank** (Tottenham), **Vincent Kompany** (Bayern Munich), and **Maurizio Sarri** (Lazio).
+- **Real Serie A Club Names and Colors:**
+  - Renames the four unlicensed Serie A clubs to **AC Milan**, **Inter Milan**, **Atalanta**, and **Lazio** with corrected club colors.
 - **2026/27 League Promotions and Relegations (67 club moves across 5 European league pyramids):**
-  - **Premier League (20 teams):** Promoted **Coventry City**, **Hull City**, **Leeds United**, and **Sunderland** *(Ipswich Town remains in Premier League)*. Relegated Southampton, West Ham, and Wolves to the EFL Championship, and Leicester City to EFL League One. Also updated EFL Championship, League One, and League Two (including Wrexham, Birmingham City, Bolton, Charlton Athletic, and Lincoln City in the Championship).
+  - **Premier League (20 teams):** Promoted **Coventry City**, **Hull City**, **Leeds United**, and **Sunderland** *(Ipswich Town remains in Premier League)*. Relegated Southampton, West Ham, and Wolves to the EFL Championship, and Leicester City to EFL League One. Also updates EFL Championship, League One, and League Two.
   - **LALIGA EA SPORTS (20 teams):** Promoted **RC Deportivo**, **Racing Santander**, **Málaga CF**, **Elche CF**, and **Levante UD**. Relegated RCD Mallorca, Real Valladolid, UD Las Palmas, CD Leganés, and Girona FC to LALIGA HYPERMOTION.
   - **Serie A Enilive (20 teams):** Promoted **Frosinone** and **Sassuolo** *(Venezia and Monza remain in Serie A)*. Relegated Hellas Verona and Empoli to Serie BKT.
-  - **Bundesliga (18 teams):** Promoted **FC Schalke 04**, **SV Elversberg**, **SC Paderborn 07**, **Hamburger SV**, and **1. FC Köln**. Relegated VfL Wolfsburg, VfL Bochum, Holstein Kiel, FC St. Pauli, and Heidenheim to 2. Bundesliga. Also updated 2. Bundesliga and 3. Liga swaps.
+  - **Bundesliga (18 teams):** Promoted **FC Schalke 04**, **SV Elversberg**, **SC Paderborn 07**, **Hamburger SV**, and **1. FC Köln**. Relegated VfL Wolfsburg, VfL Bochum, Holstein Kiel, FC St. Pauli, and Heidenheim to 2. Bundesliga. Also updates 2. Bundesliga and 3. Liga swaps.
   - **Ligue 1 McDonald's (18 teams):** Promoted **FC Lorient**, **ESTAC Troyes**, and **Paris FC**. Relegated Montpellier, Stade de Reims, and AS Saint-Étienne to Ligue 2 BKT. *(FC Nantes remains in Ligue 1 as the 18th club because Le Mans FC does not exist in FC 25.)*
   - > **NOTE:** All 50 leagues keep their exact original team counts so Career Mode schedules generate without crashes.
-- **2026/27 Real-Life Transfers:** More than 5,000 player transfers across all available leagues, including August–October 2026 deadline deals:
-  - **FC Barcelona:** Rodri, Anthony Gordon, Karim Adeyemi, Gabriel Jesus, João Cancelo, Dominik Livaković
-  - **Real Madrid:** Marc Cucurella, Trent Alexander-Arnold, Ibrahima Konaté, Bernardo Silva, Denzel Dumfries, Yan Diomande
-  - **Arsenal:** Bruno Guimarães, Viktor Gyökeres, Ezri Konsa
-  - **Liverpool:** Alexander Isak, Florian Wirtz, Bradley Barcola, Hugo Ekitiké, Ronald Araújo
-  - **Manchester City:** Gianluigi Donnarumma, Enzo Fernández, Rayan Cherki, Marc Guéhi, Antoine Semenyo, Iliman Ndiaye
-  - **Chelsea:** Emiliano Martínez, Morgan Rogers, João Pedro, Maxence Lacroix, Valentín Barco, Pep Chavarría
-  - **Manchester United:** Youri Tielemans, Matheus Cunha, Bryan Mbeumo, Carlos Baleba, Andrey Santos
-  - **Tottenham Hotspur:** Sandro Tonali, Omar Marmoush, Savinho, Mohammed Kudus, Xavi Simons, Andrew Robertson, Tosin Adarabioyo
-  - **Other Major Clubs:** Ferran Torres & Maghnes Akliouche (PSG), Luka Modrić & Gonçalo Ramos (AC Milan), Curtis Jones, John Stones & Djed Spence (Inter Milan), Nick Woltemade, Kamil Grabara & Pape Matar Sarr (Juventus), Rafael Leão (Galatasaray), Mohamed Salah (Trabzonspor)
-- **FC 27 Player Ratings and Stats:** Overall rating (OVR), potential, and 44 gameplay attributes match the FC 27 database for 13,282 players.
-- **Official 2026/27 Shirt Numbers:** Club shirt numbers match the 2026/27 season with zero duplicate numbers per club.
-- **In-Game Squad Name:** `Real27v2`
+- **2026 International National Teams (319 call-up updates):**
+  - Updates Men's and Women's national team squads, lineups, and call-ups for 2026.
+- **Pre-Unlocked Real Faces, Hair, and Tattoos (ViP3eR AIO FacePack V9 Patch):**
+  - Patches 313 players (268 newly unlocked real faces, 24 tattoo updates, and 4 hair updates), including **Joan García**, **Marco Carnesecchi**, **Elliot Anderson**, **Hugo Ekitiké**, **Fermín López**, **Tijjani Reijnders**, **Morgan Rogers**, **Nico Paz**, **Kenan Yıldız**, **Aleksandar Pavlović**, **Nico O'Reilly**, **Dean Huijsen**, and **Adam Wharton**.
+  - > **NOTE:** To see the custom 3D faces, tattoos, real Serie A crests, and 2026/27 jerseys in-game, install the optional visual `.fifamod` packs listed below with **FIFA Mod Manager**.
+- **In-Game Squad Name:** `real27v3`
 
 ---
 
@@ -53,7 +42,7 @@ The squad file updates club rosters, international national teams, player rating
 
 ## Installation Procedure
 
-1. Download the squad file [`Squads20261209175702298`](./Squads20261209175702298):
+1. Download the squad file [`Squads20261213070056069`](./Squads20261213070056069):
    - Open the file in GitHub and select **Download raw file**, or clone this repository:
      ```bash
      git clone https://github.com/notwebe/FC25-Squad26-27.git
@@ -65,11 +54,23 @@ The squad file updates club rosters, international national teams, player rating
    ```
    *(Full path: `C:\Users\<WindowsUsername>\AppData\Local\EA SPORTS FC 25\settings`)*
 4. *(Recommended)* Copy your existing `Squads...` files to a separate backup folder.
-5. Copy **`Squads20261209175702298`** into the `settings` folder.
+5. Copy **`Squads20261213070056069`** into the `settings` folder.
    > **NOTE:** Keep the exact file name. Do not add a file extension such as `.txt` or `.bin`.
 6. Start **EA SPORTS FC 25** in offline mode.
 7. Go to **Settings (gear icon)** → **Profile** → **Load Squads**.
-8. Select **`Real27v2`**.
+8. Select **`real27v3`**.
+
+---
+
+## Recommended Visual Mods (Optional — FIFA Mod Manager)
+
+This squad file works standalone, and it is also pre-configured for these FC 25 visual `.fifamod` packs (arrange from **top to bottom** in **Applied Mods** — bottom overrides top):
+
+1. **Licensed Serie A Mod (by ViP3eR, TU21)** — Restores real crests, banners, and flags for Inter Milan, AC Milan, Atalanta, and Lazio.
+2. **KITS MOD 26-27 (by KORZHNIK)** — Adds 2026/27 season jerseys.
+3. **ViP3eR's AIO FacePack V9 (TU21)** — Activates the 268 pre-unlocked real faces and 24 tattoo updates.
+
+> **NOTE:** Do not install the squad files bundled inside those `.fifamod` archives. Use **`real27v3`** only.
 
 ---
 
@@ -80,11 +81,10 @@ The squad file updates club rosters, international national teams, player rating
 
 ---
 
-## Troubleshooting and Notes
+## Troubleshooting and Credits
 
-- **The `Real27v2` file does not show in Load Squads:**
+- **The `real27v3` file does not show in Load Squads:**
   1. Go to **Manager Career** → **Create New** and stop at the squad selection screen.
   2. Return to the **Main Menu** without starting the career.
-  3. Open **Settings** → **Profile** → **Load Squads** again. The `Real27v2` file will now show in the list.
-- **Starting XI Lineups:** International teams include updated 2026 Starting XIs and formations. For clubs, the transfer tool puts newly transferred players on the bench or in the reserves to protect existing formations. Adjust club Starting XIs in **Edit Teams** → **Team Sheets**, or select **Auto-Pick**.
-- **Missing New Players and Clubs:** This update moves players and clubs that already exist in the base FC 25 database. New players or clubs that are not in the FC 25 database (such as Le Mans FC) are not included.
+  3. Open **Settings** → **Profile** → **Load Squads** again. The `real27v3` file will now show in the list.
+- **Credits:** Base 26/27 squad database by **Josh (Ultimate AI FC 25 26/27 Squad Update V2)**; FacePack V9 face and tattoo IDs sourced from **ViP3eR's AIO FacePack V9 (TU21)**.
